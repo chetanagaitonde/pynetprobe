@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+pynetprobe_report.html
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
